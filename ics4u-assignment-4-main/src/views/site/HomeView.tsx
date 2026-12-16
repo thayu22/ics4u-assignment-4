@@ -1,6 +1,5 @@
 import { Box, Button, Flex, Heading, Section, Text } from "@radix-ui/themes";
 import { useNavigate } from "react-router-dom";
-import { MainView } from "./MainView";
 
 export const HomeView = () => {
   const navigate = useNavigate();
@@ -14,7 +13,7 @@ export const HomeView = () => {
               <Heading size="9" trim="both" weight="bold">
                 TMDB Explorer
               </Heading>
-              <Button onClick={() => navigate(`"/MainView"`)} size="3">
+              <Button onClick={() => navigate("/movie")} size="3">
                 Enter
               </Button>
             </Flex>

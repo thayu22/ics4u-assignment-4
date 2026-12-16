@@ -9,3 +9,4 @@ export * from "@ics4u-assignment-04/components/site/DetailItem";
 export * from "@ics4u-assignment-04/components/site/ErrorBoundary";
 export * from "@ics4u-assignment-04/components/site/Loading";
 export * from "@ics4u-assignment-04/components/site/Modal"; 
+export * from "@ics4u-assignment-04/components/tabs/MovieTabs"; 
