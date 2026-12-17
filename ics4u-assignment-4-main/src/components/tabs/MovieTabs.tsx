@@ -6,11 +6,12 @@ import { getImageUrl } from "@ics4u-assignment-04/utils";
 import { Box, Container, Flex, Section, Text } from "@radix-ui/themes"
 
 type MovieType = {
+    endPoint: string,
     path: string,
 }
 
-export const MovieTabs = ({ path }: MovieType) => {
-    const { data } = useTmdb<ListsResponse>(`${MOVIE_ENDPOINT}${path}`, { page: 1 });
+export const MovieTabs = ({ path, endPoint }: MovieType) => {
+    const { data } = useTmdb<ListsResponse>(`${endPoint}${path}`, { page: 1 });
     console.log(data?.results);
     const gridData = (data?.results ?? []).map<ImageCell>((d) => ({
         id: d.id,

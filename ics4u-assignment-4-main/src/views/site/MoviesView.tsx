@@ -1,5 +1,6 @@
 
 import { MovieTabs } from "@ics4u-assignment-04/components"
+import { MOVIE_ENDPOINT } from "@ics4u-assignment-04/constants"
 import { Box, Container, Tabs } from "@radix-ui/themes"
 
 export const MoviesView = () => {
@@ -14,16 +15,16 @@ export const MoviesView = () => {
                 </Tabs.List>
                 <Box>
                     <Tabs.Content value="now">
-                        <MovieTabs path="/now_playing" />
+                        <MovieTabs endPoint={MOVIE_ENDPOINT} path="/now_playing" />
                     </Tabs.Content>
                     <Tabs.Content value="popular">
-                        <MovieTabs path="/popular" />
+                        <MovieTabs endPoint={MOVIE_ENDPOINT} path="/popular" />
                     </Tabs.Content>
                     <Tabs.Content value="top">
-                        <MovieTabs path="/top_rated" />
+                        <MovieTabs endPoint={MOVIE_ENDPOINT} path="/top_rated" />
                     </Tabs.Content>
                     <Tabs.Content value="upcoming">
-                        <MovieTabs path="/upcoming" />
+                        <MovieTabs endPoint={MOVIE_ENDPOINT} path="/upcoming" />
                     </Tabs.Content>
                 </Box>
             </Tabs.Root>
